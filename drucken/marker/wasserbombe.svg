@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="15mm"
+   height="15mm"
+   viewBox="0 0 15 15"
+   version="1.1"
+   id="svg1"
+   xml:space="preserve"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   sodipodi:docname="wasserbombe.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"><sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="2.1184484"
+     inkscape:cx="133.58834"
+     inkscape:cy="79.539347"
+     inkscape:window-width="1873"
+     inkscape:window-height="1185"
+     inkscape:window-x="836"
+     inkscape:window-y="148"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" /><defs
+     id="defs1" /><g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-71.110474,-76.958664)"><rect
+       style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:1.22875;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke fill markers"
+       id="rect54"
+       width="15"
+       height="15"
+       x="-86.110474"
+       y="-91.958664"
+       ry="1.7677692"
+       rx="1.7677692"
+       transform="scale(-1)" /><path
+       style="fill:#ffffff;stroke-width:0.215907"
+       d="m 78.047253,90.910627 c -0.664278,-0.08367 -1.935106,-0.575739 -2.076155,-0.803963 -0.02155,-0.03493 -0.177888,-0.152188 -0.347347,-0.260585 -3.446765,-2.204868 -1.754016,-7.792124 2.834224,-9.354931 0.489161,-0.166617 0.802529,-0.30529 0.856877,-0.379188 0.04716,-0.06406 0.209,-0.274812 0.3597,-0.468309 l 0.274018,-0.351799 -0.03836,-0.523079 -0.03836,-0.52308 0.19282,-0.137529 c 0.331615,-0.236503 0.822932,-0.192705 1.497741,0.133544 0.840961,0.406569 0.893532,0.581773 0.312875,1.042814 -0.483108,0.383598 -0.541732,0.500107 -0.420815,0.836351 0.06493,0.1805 0.08763,0.348939 0.06414,0.474423 -0.03255,0.173701 0.0035,0.25169 0.335873,0.727222 3.295803,4.714358 1.114567,10.20769 -3.807151,9.588109 z"
+       id="path15"
+       sodipodi:nodetypes="sssssscccssssssss" /></g></svg>
