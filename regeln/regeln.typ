@@ -136,7 +136,7 @@ Dabei muss darauf geachtet werden, links und rechts 15cm Platz zu lassen.
 
 #align(
   center,
-  image("abbildungen/spielfiguren_aufstellen.svg", width: 80%),
+  image("abbildungen/spielfiguren_aufstellen.svg", width: 70%),
 )
 
 == Fund-Ausrüstung verteilen
